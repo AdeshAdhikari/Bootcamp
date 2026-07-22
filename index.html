@@ -14,7 +14,18 @@
   <div class="fixed inset-0 bg-gradient-to-b from-indigo-950/20 via-transparent to-purple-950/20 pointer-events-none"></div>
   <div class="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
 
-  <div class="relative min-h-screen flex items-center justify-center p-4">
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 right-0 z-50 h-14 flex items-center justify-between px-4 md:px-8 bg-[#0a0a0f]/80 backdrop-blur-lg border-b border-white/5">
+    <a href="#" class="flex items-center gap-2.5">
+      <span class="w-7 h-7 flex items-center justify-center text-lg">&#9812;</span>
+      <span class="text-base font-bold tracking-tight text-white/90">Chess Master</span>
+    </a>
+    <div class="flex items-center gap-4">
+      <span class="text-xs text-gray-500 hidden sm:block">&#9813; &#9814; &#9815; &#9816;</span>
+    </div>
+  </nav>
+
+  <div class="relative min-h-screen flex items-center justify-center p-4 pt-20">
     <div class="flex flex-col xl:flex-row items-center gap-6 xl:gap-8">
       <!-- Left: Captured Black -->
       <div class="hidden xl:flex flex-col gap-4 min-w-[170px]">
